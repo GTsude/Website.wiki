@@ -1,0 +1,1 @@
+Hier kan je de ERD van de DB vinden. [HIER](https://drive.google.com/open?id=1A6TiXak-NnOkec2taXTj9_Gqwv0MqD1-)
